@@ -1,4 +1,3 @@
-
 insert into olap.fact_buys (external_id, product_external_id, range_external_id, category_external_id, vendor_external_id, quantity, amount, period_id) values (4780421, 4368, 42, 203, 200, 2.7640, 892.77, 202011);
 insert into olap.fact_buys (external_id, product_external_id, range_external_id, category_external_id, vendor_external_id, quantity, amount, period_id) values (4780422, 4619, 42, 204, 208, 9.0000, 1809.00, 202011);
 insert into olap.fact_buys (external_id, product_external_id, range_external_id, category_external_id, vendor_external_id, quantity, amount, period_id) values (4780433, 4365, 42, 203, 91, 10.0000, 2420.00, 202011);
